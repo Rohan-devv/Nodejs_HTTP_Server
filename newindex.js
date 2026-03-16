@@ -22,11 +22,13 @@
 //   });
 // };  
 
+//++++++++++++++++++++++++++++++++++++ MY code +++++++++++++++++++++++++++++++++++++++++++
 
 const express = require('express')
 const app = express()
 
-app.use(express.json())  
+app.use(express.json()) 
+
 /*
 2️⃣ What express.json() Already Did
 
@@ -85,7 +87,7 @@ app.get('/data', (req, res) => {
 })
 
 app.post('/order', (req, res) => {
-  const data = req.body
+  const data = req.body  // yaha JS Object milega directly
   res.status(200).json({
    status: "received",
    order: req.body

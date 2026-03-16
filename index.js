@@ -52,3 +52,7 @@ const server = http.createServer((req, res) => {
 
 // Objects cannot travel on network.
 // They must become JSON text first.
+
+//✅ One-line summary
+
+// Express converts JavaScript objects to JSON because HTTP can only transmit text/bytes, and JSON is the universal text format for sending structured data.
